@@ -1,0 +1,14 @@
+# Secrets - never commit keys or env files
+.env
+*.key
+*.pem
+secrets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Internal validation evidence (raw, pre-redaction)
+scripts/reports/
